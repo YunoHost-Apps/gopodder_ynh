@@ -6,7 +6,7 @@ name = "goPodder"
 description.en = "Podcast synchronization server compatible with the gPodder API"
 description.fr = "Serveur de synchronisation de podcast compatible avec l'API gPodder"
 
-version = "1.4.2~ynh1"
+version = "1.5.1~ynh1"
 
 maintainers = []
 
@@ -44,12 +44,12 @@ ram.runtime = "50M"
         extract = false
         rename = "gopodder"
 
-        amd64.url = "https://github.com/cbrgm/gopodder/releases/download/v1.4.2/gopodder_linux-amd64"
-        amd64.sha256 = "09067bb52401a635a5e047dd5ed9ab82276e18ab1b75a9056c4161c57afc45af"
-        arm64.url = "https://github.com/cbrgm/gopodder/releases/download/v1.4.2/gopodder_linux-arm64"
-        arm64.sha256 = "ea5dc5a45459ef8895ac332d7358227cb643b3993c63166d3713cc4248a6019d"
-        i386.url = "https://github.com/cbrgm/gopodder/releases/download/v1.4.2/gopodder_linux-386"
-        i386.sha256 = "e9f1e27227f8bce53e2c09278395563dd0438e300221fe2e5d4b456c77a28f3b"
+        amd64.url = "https://github.com/cbrgm/gopodder/releases/download/v1.5.1/gopodder_linux-amd64"
+        amd64.sha256 = "fd4105bd42e10173100490838fee494e38b551cc455f8101c9159c735fc0c674"
+        arm64.url = "https://github.com/cbrgm/gopodder/releases/download/v1.5.1/gopodder_linux-arm64"
+        arm64.sha256 = "490ace3155127fe78c34ed2b1007627065be5e1f6b69085a5eb4785cd320ff61"
+        i386.url = "https://github.com/cbrgm/gopodder/releases/download/v1.5.1/gopodder_linux-386"
+        i386.sha256 = "8f2d6418bd665819245bbd215ac72d1380d9d020ca3e24a67d897e9ea255b6d5"
 
         autoupdate.strategy = "latest_github_release"
         autoupdate.asset.amd64 = "^gopodder_linux-amd64$"
